@@ -1,0 +1,22 @@
+[package]
+name = "storage-check"
+version = "0.1.0"
+edition = "2021"
+description = "Analyse l'occupation disque d'un dossier de façon arborescente"
+license = "MIT"
+readme = "README.md"
+
+# Portage en Rust de python/storage-check.
+# Comme le programme Python (dependencies = []), aucune dépendance externe.
+
+[lib]
+name = "storage_check"
+path = "src/lib.rs"
+
+[[bin]]
+name = "storage-check"
+path = "src/main.rs"
+
+[[bin]]
+name = "storage-check-bench"
+path = "src/bin/bench.rs"

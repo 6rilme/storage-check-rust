@@ -1,0 +1,2 @@
+# Binaire : target/ est régénérable ; Cargo.lock doit rester versionné.
+/target
